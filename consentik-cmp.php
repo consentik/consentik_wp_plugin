@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: Consentik CMP – GDPR/CCPA Cookie Consent Banner
+ * Plugin Name: Consentik CMP – GDPR Cookie Consent Banner
  * Plugin URI: https://consentik.com
  * Description: Connects your WordPress or WooCommerce site to Consentik CMP: cookie consent banner, Google Consent Mode v2, and consent-aware WooCommerce order attribution.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Requires at least: 6.3
  * Requires PHP: 7.4
  * Author: Consentik
@@ -24,7 +24,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'CONSENTIK_CMP_VERSION', '1.1.0' );
+define( 'CONSENTIK_CMP_VERSION', '1.1.1' );
 define( 'CONSENTIK_CMP_PLUGIN_FILE', __FILE__ );
 define( 'CONSENTIK_CMP_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'CONSENTIK_CMP_PLUGIN_PATH', plugin_dir_path( __FILE__ ) );
