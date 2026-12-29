@@ -110,12 +110,13 @@ window.__CST_INLINE_DEFAULT_SET = true;";
 			return;
 		}
 
-		// Same cache-buster as the embed snippet: the minute, so a published change shows up quickly.
+		// The hour, not the minute: a new version on every page made browsers and the CDN download the same file
+		// again. Banner text and design are not in this file: they come from index.json, which has no version.
 		wp_enqueue_script(
 			'consentik-cmp-js',
 			self::site_url( 'index.js' ),
 			array(),
-			gmdate( 'i' ),
+			gmdate( 'YmdH' ),
 			array(
 				'strategy'  => 'async',
 				'in_footer' => false,
