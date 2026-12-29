@@ -4,7 +4,7 @@ Donate link: https://consentik.com/
 Tags: gdpr, cookie banner, cookie consent, woocommerce
 Requires at least: 6.3
 Tested up to: 7.2
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 Requires PHP: 7.4
 WC requires at least: 8.9
 WC tested up to: 11.4
@@ -84,6 +84,9 @@ No, but it is useful if other plugins on your site support it.
 The plugin's settings in WordPress. Your Consentik account and banner stay as they are.
 
 == Changelog ==
+
+= 1.1.2 =
+* Fixed: the banner script address changed every minute, so visitors downloaded the same file again as they moved between pages. It now changes once an hour.
 
 = 1.1.1 =
 * Change the plugin name to match what the plugin supports today.
